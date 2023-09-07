@@ -1,7 +1,9 @@
-* CAPÍTULO 1. GESTIÓN DE LA SEGURIDAD INFORMÁTICA
-** 1.1 QUÉ SE ENTIENDE POR SEGURIDAD INFORMÁTICA
-** 1.2 OBJETIVOS DE LA SEGURIDAD INFORMÁTICA
-** 1.3 SERVICIOS DE SEGURIDAD DE LA INFORMACIÓN
-** 1.4 CONSECUENCIAS DE LA FALTA DE SEGURIDAD
-** 1.5 PRINCIPIO DE “DEFENSA EN PROFUNDIDAD"
-** 1.6 GESTIÓN DE LA SEGURIDAD DE LA INFORMACIÓN SGSI
+* Capitulo 1. Gestión de la seguridad informática
+** 1.1 Qué se entiende por seguridad informática
+*** 1-Disciplina que protege la integridad y la privacidad de la información que se almacena en el sistema informático u ordenador, de cualquier posible ataque o acceso no autorizado
+*** 2-Por lo tanto, la seguridad informática es la gestión de los riesgos relacionados con la información o los datos del sistema u ordenador, es decir, los riesgos que conlleva su uso, procesamiento, almacenamiento o transmisión, además de los sistemas y procesos que se emplean en el desempeño de estas actividades.
+** 1.2 Objetivos 
+** 1.3 Servicios
+** 1.4 Cnsecuéncias
+** 1.5 Principio de  “DEFENSA EN PROFUNDIDAD"
+** 1.6 Gestión de la seguridad de la información "SGSI"
