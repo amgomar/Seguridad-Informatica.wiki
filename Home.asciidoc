@@ -1,9 +1,11 @@
-Welcome to the Certificado IFCT0109 Seguridad-Informatica 420h
+# Welcome to the Certificado IFCT0109 Seguridad-Informatica 420h
 
 image
 
-Listado de contenidos de los módulos
-2. MF0486_3: Seguridad en equipos informáticos (90 horas).
+# Listado de contenidos de los módulos
+
+## 2. MF0486_3: Seguridad en equipos informáticos (90 horas).
+
 2.1. Criterios generales comúnmente aceptados sobre seguridad de los equipos informáticos.|
 
 2.2. Análisis de impacto de negocio.
@@ -22,7 +24,8 @@ Listado de contenidos de los módulos
 
 2.9. Implantación y configuración de cortafuegos.
 
-3. MF0487_3: Auditoría de seguridad informática (90 horas).
+## 3. MF0487_3: Auditoría de seguridad informática (90 horas).
+
 3.1. Criterios generales comúnmente aceptados sobre auditoría informática.
 
 3.2. Aplicación de la normativa de protección de datos de carácter personal.
@@ -35,7 +38,8 @@ Listado de contenidos de los módulos
 
 3.6. Guías para la ejecución de las distintas fases de la auditoria de sistemas de información.
 
-4. MF0488_3: Gestión de incidentes de seguridad informática (90 horas).
+## 4. MF0488_3: Gestión de incidentes de seguridad informática (90 horas).
+
 4.1. Sistemas de detección y prevención de intrusiones (IDS/IPS)
 
 4.2. Implantación y puesta en producción de sistemas IDS/IPS
@@ -48,14 +52,16 @@ Listado de contenidos de los módulos
 
 4.6. Análisis forense informático.
 
-5. MF0489_3: Sistemas seguros de acceso y transmisión de datos (60 horas)
+## 5. MF0489_3: Sistemas seguros de acceso y transmisión de datos (60 horas)
+
 5.1. Criptografía.
 
 5.2. Aplicación de una infraestructura de clave pública (PKI).
 
 5.3. Comunicaciones seguras.
 
-6. MF0490_3: Gestión de servicios en el sistema informático (90 horas).
+## 6. MF0490_3: Gestión de servicios en el sistema informático (90 horas).
+
 6.1. Gestión de la seguridad y normativas.
 
 6.2. Análisis de los procesos de sistemas.
