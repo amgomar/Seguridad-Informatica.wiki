@@ -80,12 +80,14 @@ la nube para reducir el coste, pero mantiene la propiedad de
 algunos recursos, es la más común
 y, generalmente, se utiliza en las empresas por ser la más
 eficiente
+
+
 # Servicios TI y nuevas tecnologías
 La **tecnología** es una **ciencia en constante evolución** y, además, lo hace de manera exponencial en plena era digital,
 por lo que es necesario mantenerse actualizado con las nuevas tendencias y novedades que surgen en el mercado, Por este motivo, la **transformación digital** está
 impactando de forma notable. Si bien es cierto que algunas de las tendencias que veremos a continuación llevan varios
 años entre nosotros, cada vez se asientan más en el mercado y es importante conocerlas
-* **Ciberseguridad**: La ciberseguridad intenta evitar y/o recuperarse de
+##  **Ciberseguridad**: La ciberseguridad intenta evitar y/o recuperarse de
 todas las acciones o efectos que puedan perturbar el
 correcto funcionamiento de un sistema informático, ya
 sea un software o un hardware. También es conocida
@@ -131,10 +133,10 @@ Este análisis consta de una serie de etapas destinadas a garantizar que las
 evidencias encontradas tengan una validez, desde las cuales se extrae
 información de cualquier soporte sin alterar su estado, lo que permite que se
 encuentren datos ocultos, eliminados o dañados
-* **IoT**:
-* **IA**, 
-* **Cloud Computing**, 
-* **Blockchain**
+##  **IoT**:
+##  **IA**, 
+##  **Cloud Computing**, 
+##  **Blockchain**
 
  
 
