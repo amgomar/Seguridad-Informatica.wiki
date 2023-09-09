@@ -1,4 +1,4 @@
-#  **¿Qué es la tecnología?** 
+#  **1.1 ¿Qué es la tecnología?** 
 
 Es el conjunto de conocimientos y técnicas que se
 emplean para alcanzar un determinado objetivo o
@@ -8,7 +8,7 @@ calidad de vida. Por ejemplo, se construye un puente
 para poder pasar de un sitio a otro, o se crea un robot
 para realizar tareas repetitivas de forma automática
 
-# ¿Qué es TIC? Tecnologías de la Información y la Comunicación (TIC). 
+# 1.2 ¿Qué es TIC? Tecnologías de la Información y la Comunicación (TIC). 
 
 Las **Tecnologías de la Información y la Comunicación TIC** son un conjunto de servicios,equipos y dispositivos que pretenden la mejora de la calidad de vida de las personas, y se integrana los sistemas de información de manera interconectada y complementaria. 
 Las TIC pueden representarse como dos conjuntos, formados por:  
@@ -29,7 +29,7 @@ entre diferentes dispositivos. Las infraestructuras de telecomunicaciones son to
 técnicos que transportan los diferentes servicios de comunicación (radio, televisión, teléfono y comunicaciones de
 banda ancha) 
 
-# ¿Qué es TI o IT? Infraestructura Tecnológica.
+# 1.3 ¿Qué es TI o IT? Infraestructura Tecnológica.
 
 **La infraestructura de tecnología de la información (TI)**  es el conjunto de elementos
 necesarios para operar y gestionar entornos TI empresariales, es decir, es el conjunto de
@@ -87,7 +87,7 @@ y, generalmente, se utiliza en las empresas por ser la más
 eficiente
 
 
-# Servicios TI y nuevas tecnologías
+# 1.4 Servicios TI y nuevas tecnologías
 
 La **tecnología** es una **ciencia en constante evolución** y, además, lo hace de manera exponencial en plena era digital,
 por lo que es necesario mantenerse actualizado con las nuevas tendencias y novedades que surgen en el mercado, Por este motivo, la **transformación digital** está
@@ -176,21 +176,21 @@ información útil según nuestra posición geolocalizada en un momento concreto
 
 ### Desventajas
 
-* **La información no siempre se encuentra cifrada**: una configuración deficiente del
+   * **La información no siempre se encuentra cifrada**: una configuración deficiente del
 dispositivo puede provocar un acceso no autorizado a la información que transmite y/o
 recibe y provocar, por ejemplo, que un usuario no autorizado acceda a una vivienda.
-* **Requiere de una inversión previa en tecnología:** es necesario adquirir los
+   * **Requiere de una inversión previa en tecnología:** es necesario adquirir los
 dispositivos con la tecnología adecuada para que se puedan conectar a Internet. Por
 ejemplo, los enchufes inteligentes de las bombillas actuales son más caros que los
 convencionales y es necesario configurarlos para poder darles un uso óptimo.
-* **La reducción de la intimidad:** estos dispositivos permiten que los espacios privados
+   * **La reducción de la intimidad:** estos dispositivos permiten que los espacios privados
 se abran al espacio público, lo que puede provocar problemas de privacidad. Por
 ejemplo, las cámaras de seguridad que no se encuentren configuradas correctamente
 pueden usarse de forma incorrecta.
-* **Profundiza en la brecha tecnológica**: sobre todo si comparamos el acceso a Internet
+   * **Profundiza en la brecha tecnológica**: sobre todo si comparamos el acceso a Internet
 entre diferentes países o, por el ejemplo, la diferencia de uso existente entre entornos
 rurales o urbanos.
-* **La falta de compatibilidad entre algunos dispositivos:** los sistemas
+   * **La falta de compatibilidad entre algunos dispositivos:** los sistemas
 IoT no están estandarizados, por lo que determinados dispositivos no
 pueden trabajar de forma conjunta entre sí, a pesar de estar diseñados
 para ofrecer el mismo servicio. Por ejemplo, unas bombillas de un
@@ -199,42 +199,127 @@ debido al diferente uso de los protocolos de comunicación
 
 ### Riesgos más comunes:
 
-*** Los problemas de privacidad:** se trata de una de las amenazas más importantes de estos dispositivos ya que, para
+   * **Los problemas de privacidad:** se trata de una de las amenazas más importantes de estos dispositivos ya que, para
 que funcionen bien y sean eficaces, deben recopilar una gran cantidad de datos. A su vez, estos datos se envían a los
 proveedores de los dispositivos para su tratamiento y, en algunas ocasiones, los comparten (o venden) a terceros.
 Además, al encontrarse los dispositivos IoT en modo de escucha continua, incluso de acciones que no
 necesariamente están vinculadas con la función para la que están diseñados, se puede producir una pérdida de
 privacidad de las personas
-* **Las amenazas de seguridad y malware:** los dispositivos IoT están conectados a Internet, por lo que pueden ser
+   * **Las amenazas de seguridad y malware:** los dispositivos IoT están conectados a Internet, por lo que pueden ser
 atacados y poner en riesgo toda la red del hogar o de la empresa. Existen algunos malware específicos para IoT,
 como Silex, que en 2019 atacó y bloqueó más de 2.000 dispositivos IoT.
-• **Los robos:** muchos dispositivos IoT almacenan una gran cantidad de información que puede suponer un riesgo. Una
+   * **Los robos:** muchos dispositivos IoT almacenan una gran cantidad de información que puede suponer un riesgo. Una
 cerradura con un sistema de seguridad, o nuestro propio teléfono, tiene información sobre nuestros movimientos,
 conoce nuestras rutinas y sabe cuándo estamos en casa y cuándo no. Algunos dispositivos, incluso, llegan a
 almacenar contraseñas, documentos de identidad o datos de tarjetas de crédito.
-* **El secuestro de dispositivos:** existen ciberdelincuentes con la capacidad de hacerse con el control de diferentes
+   * **El secuestro de dispositivos:** existen ciberdelincuentes con la capacidad de hacerse con el control de diferentes
 dispositivos mediante alguna brecha de seguridad para pedir un «rescate» económico que permita recuperar el
 control de los sistemas o equipos.
-* **Los problemas de cumplimiento:** los dispositivos IoT están configurados para cumplir las órdenes de las personas
+   * **Los problemas de cumplimiento:** los dispositivos IoT están configurados para cumplir las órdenes de las personas
 autorizadas. Sin embargo, en muchas ocasiones, es fácil realizar un ataque de suplantación, por ejemplo, a través de
 los comandos de voz, reproduciéndolos con un ordenador.
 
 
 ### Medidas preventivas:
 
-* Mantener los dispositivos y los controladores actualizados.
-* Utilizar contraseñas seguras para acceder a los dispositivos. Estas contraseñas no deben tener datos personales y
+   * Mantener los dispositivos y los controladores actualizados.
+   * Utilizar contraseñas seguras para acceder a los dispositivos. Estas contraseñas no deben tener datos personales y
 deben cambiarse con cierta frecuencia.
-* Si disponen de doble factor de autentificación u opciones de acceso biométrico, es recomendable activarlos.
+   * Si disponen de doble factor de autentificación u opciones de acceso biométrico, es recomendable activarlos.
 Proteger nuestra Red, así como los dispositivos que lo permitan, con programas antivirus y antimalware.
-* Antes de comprar algún dispositivo, verificar si el fabricante proporciona actualizaciones de seguridad y comprobar
+   * Antes de comprar algún dispositivo, verificar si el fabricante proporciona actualizaciones de seguridad y comprobar
 la política de protección de datos personales que tiene
 
- 
 
-##  **IA**, 
+##  **Inteligencia Artificial IA**
+
+La inteligencia artificial (IA) es la combinación de diferentes algoritmos cuyo
+propósito es replicar la conducta humana en máquinas para que operen de forma
+autónoma. Ejemplos de IA:  los asistentes de voz, las recomendaciones
+de productos según los hábitos o preferencias de compras, o los chatbots de las
+páginas web, detección facial...
+
 
 ##  **Cloud Computing**, 
+
+La computación en la nube (o cloud computing) es una tecnología que permite el acceso a programas, el
+almacenamiento de archivos y el procesamiento de datos de forma remota a través de Internet.
+Los recursos como el hardware, el software y el almacenamiento de los datos se pueden ofrecer bajo
+demanda, lo que proporciona al usuario final flexibilidad de dimensionamiento y acceso, además de permitirle abstraerse
+de la infraestructura tecnológica necesaria, ya que simplemente requiere que el usuario disponga de un navegador web
+con conexión a la Red para tener acceso a los procesos y/o a los datos
+
+### Ventajas
+
+   * La reducción de infraestructura: el alojamiento de datos, la información y los servicios en
+la nube permite a las empresas acceder desde cualquier dispositivo que tenga
+conectividad a Internet.
+   * El bajo coste: no es necesario invertir en centros de almacenamiento físicos.
+   * Una mayor flexibilidad: los servidores en la nube ofrecen a los usuarios la posibilidad de
+solicitar más recursos bajo demanda. Por ello, gracias a la escalabilidad, cuando una
+empresa crece, su servicio de almacenamiento puede hacerlo también
+
+### Inconvenientes
+
+   * La dependencia de Internet: se requiere una conectividad permanente a Internet para acceder a la información y los
+datos almacenados en la nube.
+   * La privacidad vulnerable: la seguridad en cloud es una responsabilidad compartida entre el usuario y el proveedor
+del servicio. La privacidad de la información es uno de los aspectos más sensibles de una empresa, y existe la
+posibilidad de que algunos datos puedan no estar seguros
+   * La dependencia de un proveedor: la migración de servicios de un proveedor a otro puede ser muy complicada, ya
+que normalmente se genera una dependencia con el proveedor inicial motivada por que cada proveedor ofrece unos
+servicios y una estructura de almacenamiento de la información también propia, por lo que, antes de optar por un
+proveedor, es conveniente realizar un estudio para averiguar cuál es el que mejor se adapta a las necesidades de la
+empresa.
+
+### Tipos de cloud computing según su exclusividad
+
+   * **Nube pública:** ste servicio se ofrece de manera pública a través de Internet, por lo tanto, cualquier usuario con acceso a la Red puede
+hacer uso de él. Los recursos (hardware, software y otros componentes de la infraestructura) son propiedad de un
+proveedor que los administra y los ofrece a través de Internet. Así, dependiendo de la capacidad de almacenamiento que
+el usuario requiera, puede ser gratuito o de pago
+
+   * **Nube privada:**  Este servicio está formado por los recursos que utiliza, única y
+exclusivamente, una empresa u organización, es decir, solo
+los usuarios seleccionados podrán acceder a esta nube a
+través de una red interna privada. El cloud privado puede
+ubicarse tanto de manera física en las instalaciones de la
+empresa, como alojarla en la infraestructura de un proveedor
+de servicios. Este tipo de nube suelen utilizarla empresas que
+buscan un nivel mayor de control sobre la información,
+consiguiendo así mayor nivel de seguridad y de privacidad
+
+   * **Nube Hibrida:** Este servicio es una combinación de la nube pública y
+la privada, o puede ser una combinación de nube
+pública junto con una infraestructura tradicional (y tener
+parte de los recursos instalados en local), permitiendo
+el uso de servicios con diferentes beneficios que
+ofrecen la capacidad de crear una gestión de procesos
+mejor organizada. La nube híbrida tiene los mismos
+proveedores que la nube pública
+
+### Tipos de cloud computing en función de su nivel de gestión
+
+   * SaaS Aplicación como software de servicio o Software as a Service (SaaS):
+
+Permite a los usuarios conectarse a las aplicaciones alojadas en la nube a través de Internet. Aunque encontramos
+algunas aplicaciones gratuitas, por lo general, las empresas y algunos usuarios pagan por su uso.
+Para usuarios finales. Ejemplos: Gmail, Trello, Office 365
+
+   * PaaS Plataforma como servicio o Platform as a Service (PaaS): 
+
+Este tipo de servicio se utiliza para la creación de aplicaciones; permitiendo la administración de los servidores, el
+almacenamiento de datos y el acceso a las herramientas necesarias para el desarrollo del software
+Para desarrolladores de software. Ejemplos: Flynn, Cloud Foundry Heroku, OpenShift
+
+   * IaaS Infraestructura como servicio o Infrastructure as a Service (IaaS):
+
+Los usuarios son los responsables de la administración de las aplicaciones y los tiempos de ejecución y de
+datos; ofreciendo así recursos relacionados con el proceso, almacenamiento y las redes a través de un proveedor, con la
+característica de que son de pago por uso
+Para Arquitectos de red y administradoes de IT Ejemplos: Stackscale, AWS, VMware, Azure
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/116c3c15-430d-4c80-aa1b-79464af9b69a)
 
 ##  **Blockchain**
 
