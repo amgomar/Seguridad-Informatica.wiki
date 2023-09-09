@@ -240,7 +240,7 @@ de productos según los hábitos o preferencias de compras, o los chatbots de la
 páginas web, detección facial...
 
 
-##  **Cloud Computing**, 
+## 1.4.4. **Cloud Computing**, 
 
 La computación en la nube (o cloud computing) es una tecnología que permite el acceso a programas, el
 almacenamiento de archivos y el procesamiento de datos de forma remota a través de Internet.
@@ -322,7 +322,7 @@ Para Arquitectos de red y administradoes de IT Ejemplos: Stackscale, AWS, VMware
 ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/116c3c15-430d-4c80-aa1b-79464af9b69a)
 
 
-## 1.4.4. **Blockchain**
+## 1.4.5.. **Blockchain**
 
 Blockchain o cadena de bloques es un concepto que
 hace referencia a un libro de contabilidad cuya
