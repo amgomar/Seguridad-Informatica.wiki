@@ -105,7 +105,7 @@ como seguridad de tecnología de la información o
 seguridad de la información electrónica y aplica al resto de tecnologías. 
 Además se aplica en diversos contextos.
 
-### Puede dividirse en algunas categorías comunes en función de su ámbito de aplicación:
+Puede dividirse en algunas categorías comunes en función de su ámbito de aplicación:
 
    * **La seguridad de Red**: es la práctica de proteger, y/o recuperar el control, de una red informática de intrusiones, ya
 sean dirigidas o a través de un malware. Por ejemplo, es muy común utilizar firewalls o IDS e IPS para monitorear el
