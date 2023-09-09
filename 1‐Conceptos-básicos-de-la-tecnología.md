@@ -1,4 +1,5 @@
 #  **¿Qué es la tecnología?** 
+
 Es el conjunto de conocimientos y técnicas que se
 emplean para alcanzar un determinado objetivo o
 resolver un problema, es decir, es una respuesta de la
@@ -8,6 +9,7 @@ para poder pasar de un sitio a otro, o se crea un robot
 para realizar tareas repetitivas de forma automática
 
 # ¿Qué es TIC? Tecnologías de la Información y la Comunicación (TIC). 
+
 Las **Tecnologías de la Información y la Comunicación TIC** son un conjunto de servicios,equipos y dispositivos que pretenden la mejora de la calidad de vida de las personas, y se integrana los sistemas de información de manera interconectada y complementaria. 
 Las TIC pueden representarse como dos conjuntos, formados por:  
    * TC tecnologías dela comunicación, que están compuestas principalmente por la radio, la televisión, la telefonía convencional y Internet
@@ -28,13 +30,16 @@ técnicos que transportan los diferentes servicios de comunicación (radio, tele
 banda ancha) 
 
 # ¿Qué es TI o IT? Infraestructura Tecnológica.
+
 **La infraestructura de tecnología de la información (TI)**  es el conjunto de elementos
 necesarios para operar y gestionar entornos TI empresariales, es decir, es el conjunto de
 hardware, software, redes, instalaciones, etc.; que se utiliza para ofrecer servicios de TI.
 La infraestructura tecnológica puede implantarse completamente en la organización, en
 la «nube» -también conocida como cloud computing- o de una forma híbrida,
 implementando parte «en la nube» y parte en las instalaciones.
+
 ## Componentes de la IT
+
 * Ordenadores personales
 * **Servidores**: son sistemas informáticos que
 almacenan, procesan y suministran información a los usuarios de una
@@ -83,18 +88,25 @@ eficiente
 
 
 # Servicios TI y nuevas tecnologías
+
 La **tecnología** es una **ciencia en constante evolución** y, además, lo hace de manera exponencial en plena era digital,
 por lo que es necesario mantenerse actualizado con las nuevas tendencias y novedades que surgen en el mercado, Por este motivo, la **transformación digital** está
 impactando de forma notable. Si bien es cierto que algunas de las tendencias que veremos a continuación llevan varios
 años entre nosotros, cada vez se asientan más en el mercado y es importante conocerlas
-##  **Ciberseguridad**: La ciberseguridad intenta evitar y/o recuperarse de
+
+
+##  **Ciberseguridad**: 
+
+La ciberseguridad intenta evitar y/o recuperarse de
 todas las acciones o efectos que puedan perturbar el
 correcto funcionamiento de un sistema informático, ya
 sea un software o un hardware. También es conocida
 como seguridad de tecnología de la información o
 seguridad de la información electrónica y aplica al resto de tecnologías. 
-Además se aplica en diversos contextos, y puede dividirse en algunas categorías comunes en
-función de su ámbito de aplicación:
+Además se aplica en diversos contextos.
+
+### Puede dividirse en algunas categorías comunes en función de su ámbito de aplicación:
+
    * **La seguridad de Red**: es la práctica de proteger, y/o recuperar el control, de una red informática de intrusiones, ya
 sean dirigidas o a través de un malware. Por ejemplo, es muy común utilizar firewalls o IDS e IPS para monitorear el
 tráfico y los comportamientos sospechosos
@@ -133,9 +145,97 @@ Este análisis consta de una serie de etapas destinadas a garantizar que las
 evidencias encontradas tengan una validez, desde las cuales se extrae
 información de cualquier soporte sin alterar su estado, lo que permite que se
 encuentren datos ocultos, eliminados o dañados
-##  **IoT**:
+
+##  **Internet de las Cosas _(Internet of Things- IoT)_**:
+
+El Internet de las cosas (Internet of things, en inglés) es la agrupación y la interconexión de dispositivos y objetos a
+través de una red, donde todos ellos podrían ser visibles e
+interactuar. Cualquier objeto o dispositivo podría ser un dispositivo IoT, desde sensores y dispositivos mecánicos hasta
+objetos más cotidianos como el frigorífico, el calzado o la ropa. Prácticamente, cualquier objeto que se pueda imaginar
+podría estar conectado a Internet e interactuar, sin necesidad de la intervención humana. Con el Internet de las Cosas
+(IoT) se pretende lograr una interacción de máquina a máquina, lo que se conoce como una interacción M2M («machine
+to machine») o dispositivos M2M.
+
+   ### Ventajas
+
+* **La capacidad de conectarse a la Red** y, por lo tanto, tener acceso a un gran
+volumen de recursos e información.
+* **El intercambio de información de forma rápida y en tiempo real:** esta ventaja
+permite diversas aplicaciones. Por ejemplo, en el sector del medio ambiente,
+gracias al IoT, los sensores de las ciudades pueden medir la polución y, en función
+de eso, se toman medidas para restringir el tráfico.
+* **El ahorro energético y procesos más sostenibles:** la automatización y
+monitorización de los procesos conlleva un uso más eficiente de los recursos, al
+emplearse únicamente los que son necesarios; lo que se traduce en un menor
+consumo energético. Así, en la climatización de los hogares u otros inmuebles, desde
+nuestros dispositivos móviles, podemos encender y apagar la calefacción o el aire
+acondicionado.
+* **La comunicación con el entorno direct**o: actualmente, IoT nos permite abrir y cerrar
+las puertas a través de nuestro teléfono móvil y, además, también podemos recibir
+información útil según nuestra posición geolocalizada en un momento concreto.
+
+### Desventajas
+
+* **La información no siempre se encuentra cifrada**: una configuración deficiente del
+dispositivo puede provocar un acceso no autorizado a la información que transmite y/o
+recibe y provocar, por ejemplo, que un usuario no autorizado acceda a una vivienda.
+* **Requiere de una inversión previa en tecnología:** es necesario adquirir los
+dispositivos con la tecnología adecuada para que se puedan conectar a Internet. Por
+ejemplo, los enchufes inteligentes de las bombillas actuales son más caros que los
+convencionales y es necesario configurarlos para poder darles un uso óptimo.
+* **La reducción de la intimidad:** estos dispositivos permiten que los espacios privados
+se abran al espacio público, lo que puede provocar problemas de privacidad. Por
+ejemplo, las cámaras de seguridad que no se encuentren configuradas correctamente
+pueden usarse de forma incorrecta.
+* **Profundiza en la brecha tecnológica**: sobre todo si comparamos el acceso a Internet
+entre diferentes países o, por el ejemplo, la diferencia de uso existente entre entornos
+rurales o urbanos.
+* **La falta de compatibilidad entre algunos dispositivos:** los sistemas
+IoT no están estandarizados, por lo que determinados dispositivos no
+pueden trabajar de forma conjunta entre sí, a pesar de estar diseñados
+para ofrecer el mismo servicio. Por ejemplo, unas bombillas de un
+proveedor pueden no ser compatibles con los interruptores de otro
+debido al diferente uso de los protocolos de comunicación
+
+### Riesgos más comunes:
+
+*** Los problemas de privacidad:** se trata de una de las amenazas más importantes de estos dispositivos ya que, para
+que funcionen bien y sean eficaces, deben recopilar una gran cantidad de datos. A su vez, estos datos se envían a los
+proveedores de los dispositivos para su tratamiento y, en algunas ocasiones, los comparten (o venden) a terceros.
+Además, al encontrarse los dispositivos IoT en modo de escucha continua, incluso de acciones que no
+necesariamente están vinculadas con la función para la que están diseñados, se puede producir una pérdida de
+privacidad de las personas
+* **Las amenazas de seguridad y malware:** los dispositivos IoT están conectados a Internet, por lo que pueden ser
+atacados y poner en riesgo toda la red del hogar o de la empresa. Existen algunos malware específicos para IoT,
+como Silex, que en 2019 atacó y bloqueó más de 2.000 dispositivos IoT.
+• **Los robos:** muchos dispositivos IoT almacenan una gran cantidad de información que puede suponer un riesgo. Una
+cerradura con un sistema de seguridad, o nuestro propio teléfono, tiene información sobre nuestros movimientos,
+conoce nuestras rutinas y sabe cuándo estamos en casa y cuándo no. Algunos dispositivos, incluso, llegan a
+almacenar contraseñas, documentos de identidad o datos de tarjetas de crédito.
+* **El secuestro de dispositivos:** existen ciberdelincuentes con la capacidad de hacerse con el control de diferentes
+dispositivos mediante alguna brecha de seguridad para pedir un «rescate» económico que permita recuperar el
+control de los sistemas o equipos.
+* **Los problemas de cumplimiento:** los dispositivos IoT están configurados para cumplir las órdenes de las personas
+autorizadas. Sin embargo, en muchas ocasiones, es fácil realizar un ataque de suplantación, por ejemplo, a través de
+los comandos de voz, reproduciéndolos con un ordenador.
+
+
+### Medidas preventivas:
+
+* Mantener los dispositivos y los controladores actualizados.
+* Utilizar contraseñas seguras para acceder a los dispositivos. Estas contraseñas no deben tener datos personales y
+deben cambiarse con cierta frecuencia.
+* Si disponen de doble factor de autentificación u opciones de acceso biométrico, es recomendable activarlos.
+Proteger nuestra Red, así como los dispositivos que lo permitan, con programas antivirus y antimalware.
+* Antes de comprar algún dispositivo, verificar si el fabricante proporciona actualizaciones de seguridad y comprobar
+la política de protección de datos personales que tiene
+
+ 
+
 ##  **IA**, 
+
 ##  **Cloud Computing**, 
+
 ##  **Blockchain**
 
  
