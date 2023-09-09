@@ -35,7 +35,53 @@ hardware, software, redes, instalaciones, etc.; que se utiliza para ofrecer serv
 La infraestructura tecnológica puede implantarse completamente en la organización, en
 la «nube» -también conocida como cloud computing- o de una forma híbrida,
 implementando parte «en la nube» y parte en las instalaciones.
-
+### Componentes de la IT
+* Ordenadores personales
+* **Servidores**: son sistemas informáticos que
+almacenan, procesan y suministran información a los usuarios de una
+manera rápida y eficaz. Estos sistemas también permiten a varios
+usuarios acceder a diferentes recursos e información y compartirlos. El
+servidor recibe y responde a las peticiones que le hacen otros
+ordenadores, que serán los «clientes» del servidor. Esta forma de
+trabajo, donde unos ordenadores demandan una información a otro
+equipo, se conoce como modelo cliente-servidor
+* **Router**: es un dispositivo hardware que se encarga de gestionar el tráfico de información que existe entre los equipos
+y dispositivos que están conectados a una Red determinada. La función del router es determinar las rutas por las que
+pasarán los paquetes de datos, además de permitir la conexión entre varias redes
+* **Switch**: de red o conmutador es un dispositivo hardware que conecta diferentes equipos de la red en una LAN (Local
+Area Network)
+*** Firewalls**: se compone de un conjunto de reglas que definen qué tipo
+de tráfico podrá pasar y cuál será bloqueado. Tipos: 
+    * software: instalado en el ordenador;
+    * hardware: es decir, un dispositivo físico.
+* **IDS (_Intrusion Detecction System_)** Sistema detección de intrusiones: s una herramienta que detecta accesos no autorizados a un
+dispositivo o Red. Se encarga de monitorizar el tráfico de paquetes de datos
+que entran y lo analiza según una base de datos actualizada, que recoge
+posibles formas de ataque conocidas. En caso de que un paquete sea
+sospechoso, el IDS genera una alerta.
+* **IPS (_Intrusion Prevention System_)** Sistema prevención de intrusiones: es un software que protege los sistemas de ataques e
+intrusiones no autorizadas. Este componente analiza, en tiempo real, las
+actividades que se realizan en la Red, identifica cualquier acción
+sospechosa y reacciona tomando medidas de contingencia
+* **SIEM (_Security information and Event Management_)** Sistema de Gestión de eventos e información de seguridad
+* **CPD o Data Center** (Centro de proceso de Datos)
+### Tipos de Infraestructura IT
+* **La Infraestructura Tradicional (_on premise_)**: esta tipología está formada por los componentes de hardware y software. Además requiere de espacio físico y mayor coste de energía para la organización.
+* **La infraestructura _cloud_**: los usuarios acceden a esta infraestructura a través de Internet y pueden utilizar los
+recursos sin tener que instalarlos de manera local, lo que reduce el coste. Puede ser: 
+   * Pública: los recursos son propiedad de un proveedor de
+servicios en la nube que los administra y los ofrece a través de Internet. Algunos ejemplos son los proveedores
+de servicios de Microsoft Azure, Amazon Web Services y Google Cloud
+   * Privada: está formada por recursos que, única y exclusivamente, utiliza una entidad. En este caso, la
+nube puede ubicarse físicamente en las instalaciones de la organización o alojarse en las de un proveedor de
+servicios externo. Algunos ejemplos de la nube privada son ofertados por empresas como Dell, Red Hat, Oracle y
+VMware
+* **La infraestructura hibrida**: combina la infraestructura tradicional con la infraestructura en
+la nube para reducir el coste, pero mantiene la propiedad de
+algunos recursos, es la más común
+y, generalmente, se utiliza en las empresas por ser la más
+eficiente
+ 
 
 
 
