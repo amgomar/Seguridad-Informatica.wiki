@@ -95,7 +95,7 @@ impactando de forma notable. Si bien es cierto que algunas de las tendencias que
 años entre nosotros, cada vez se asientan más en el mercado y es importante conocerlas
 
 
-##  **Ciberseguridad**: 
+## 1.4.1 **Ciberseguridad**: 
 
 La ciberseguridad intenta evitar y/o recuperarse de
 todas las acciones o efectos que puedan perturbar el
@@ -146,7 +146,7 @@ evidencias encontradas tengan una validez, desde las cuales se extrae
 información de cualquier soporte sin alterar su estado, lo que permite que se
 encuentren datos ocultos, eliminados o dañados
 
-##  **Internet de las Cosas _(Internet of Things- IoT)_**:
+##  1.4.2 **Internet de las Cosas _(Internet of Things- IoT)_**:
 
 El Internet de las cosas (Internet of things, en inglés) es la agrupación y la interconexión de dispositivos y objetos a
 través de una red, donde todos ellos podrían ser visibles e
@@ -231,7 +231,7 @@ Proteger nuestra Red, así como los dispositivos que lo permitan, con programas 
 la política de protección de datos personales que tiene
 
 
-##  **Inteligencia Artificial IA**
+## 1.4.3.  **Inteligencia Artificial IA**
 
 La inteligencia artificial (IA) es la combinación de diferentes algoritmos cuyo
 propósito es replicar la conducta humana en máquinas para que operen de forma
@@ -322,7 +322,7 @@ Para Arquitectos de red y administradoes de IT Ejemplos: Stackscale, AWS, VMware
 ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/116c3c15-430d-4c80-aa1b-79464af9b69a)
 
 
-##  **Blockchain**
+## 1.4.4. **Blockchain**
 
 Blockchain o cadena de bloques es un concepto que
 hace referencia a un libro de contabilidad cuya
