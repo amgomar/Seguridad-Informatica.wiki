@@ -321,12 +321,57 @@ Para Arquitectos de red y administradoes de IT Ejemplos: Stackscale, AWS, VMware
 
 ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/116c3c15-430d-4c80-aa1b-79464af9b69a)
 
+
 ##  **Blockchain**
 
- 
+Blockchain o cadena de bloques es un concepto que
+hace referencia a un libro de contabilidad cuya
+característica principal es que es inmodificable y
+compartido. En este «libro» cada una de las
+transacciones que se realizan es almacenada por todos
+los agentes que componen la Red. La misma información
+está repartida por diversos agentes y, de este modo, se
+genera la confianza de que la transacción se ha realizado
+de la forma que ha quedado registrada.
+Las transacciones se realizan sobre activos que pueden ser tangibles (una casa, un coche, dinero
+en efectivo o un terreno) o intangibles (la propiedad intelectual, las patentes, los derechos de autor o
+las marcas).
+El uso de blockchain permite que prácticamente cualquier cosa de valor puede ser rastreada y
+comercializada en una red blockchain
+### Ventajas:
 
+   • **Una mayor precisión en las transacciones:** cada transacción debe ser verificada por todos los
+miembros de esa Red y, una vez validada una transacción, se convierte en inmodificable, ya que
+se registra de manera permanente, lo que aporta precisión y una mayor confianza y seguridad.
+   • **No necesita un intermediario:** no se requiere de un tercero o entidad que medie en la
+transacción, lo que ahorra costes y tiempo, y, por lo tanto, es más eficiente, ya que los miembros
+tienen acceso al mismo libro de contabilidad, que se encuentra duplicado y distribuido entre los
+miembros. 
 
+### ¿cómo funciona esta tecnología?
 
+   * Cada operación que se realiza es una transacción en la blockchain. Dicha transacción muestra el movimiento de un
+activo, que puede ser tangible (un producto) o intangible (la propiedad intelectual, por ejemplo). Varias transacciones
+conforman un «bloque» de datos. El bloque de datos almacena diferentes tipos de información sobre las
+transacciones, como la fecha, hora, la cantidad, etc. Además, almacena quién participa en ellas, aunque por supuesto
+no aparecerán los nombres de esos usuarios, sino que será una «clave digital», única para cada usuario. Por último,
+almacena un «hash», un código único que permite diferenciar cada bloque del resto de bloques. Sin embargo, al
+tratarse de una cadena de bloques, para que un bloque se una o conecte al anterior, debe contener también el hash
+de ese bloque previo para saber a qué cadena debe unirse el nuevo bloque.
+
+   * Cada bloque está conectado, tanto a los anteriores como a los posteriores, formando así una cadena de
+datos, que va siendo mayor a medida que el activo se mueve de un lugar a otro o la propiedad cambia
+de usuario. Los bloques confirman el tiempo exacto y la secuencia de las transacciones que conforman
+el bloque, y se encadenan de forma segura para evitar que puedan ser modificados o se inserte un
+bloque nuevo entre dos bloques existentes.
+
+   * Los bloques se agrupan juntos en una cadena irreversible, es decir, en un blockchain. Cada bloque adicional verifica el
+bloque anterior y, por lo tanto, toda la cadena de bloques (blockchain). Esto conlleva que no se pueda manipular,
+ofreciendo el aspecto clave de la inmutabilidad. Además, esta tecnología suprime la posibilidad de manipulación por
+parte de un actor malicioso, creando así un libro mayor de transacciones en el que todos los miembros de la Red
+pueden confiar.
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/d84f141e-31d5-4e48-a553-0f01637b556f)
 
 
 
