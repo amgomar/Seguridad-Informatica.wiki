@@ -1,5 +1,6 @@
  
 [3. MF0487_3: Auditoría de seguridad informática (90 horas).](https://github.com/amgomar/Seguridad-Informatica/wiki#3-mf0487_3-auditor%C3%ADa-de-seguridad-inform%C3%A1tica-90-horas)
+
 3.1. Criterios generales comúnmente aceptados sobre auditoría informática.
 
 3.2. Aplicación de la normativa de protección de datos de carácter personal.
