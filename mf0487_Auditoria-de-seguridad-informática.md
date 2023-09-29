@@ -13,3 +13,15 @@
 
 3.6. Guías para la ejecución de las distintas fases de la auditoria de sistemas de información.
 
+LA información de este modulo principalmente proviene del recurso formativo de Auditoría de
+seguridad informática Ester Chicano, temario correspondiente del certificado de profesionalidad IFC0109-Seguridad informática y de otro libro de Álvaro Gómez Vietes 
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/36069eaa-4f0e-4121-9184-f25aa4d81553) ; ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/bc20c6f2-02ea-40c6-b7d9-58f259c6fabf)
+
+
+
+ 
+
+
+
+y otras fuentes de información como puede ser de los recursos y cursos de formación gratuitos de INCIBE, CISCO, CCN-CERT
