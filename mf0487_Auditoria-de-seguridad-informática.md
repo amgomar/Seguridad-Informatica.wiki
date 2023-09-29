@@ -18,10 +18,9 @@ seguridad informática Ester Chicano, temario correspondiente del certificado de
 
 ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/36069eaa-4f0e-4121-9184-f25aa4d81553) ; ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/bc20c6f2-02ea-40c6-b7d9-58f259c6fabf)
 
-
-
- 
-
-
-
 y otras fuentes de información como puede ser de los recursos y cursos de formación gratuitos de INCIBE, CISCO, CCN-CERT
+de cisco tenemos : 
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/e7409e1a-83e7-4b4f-8f48-e6420a828a75) ; 
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/2993e0a0-12ed-4c07-8949-a19c7d5fd994)
+
+
