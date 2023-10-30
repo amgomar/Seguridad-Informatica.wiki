@@ -46,6 +46,43 @@ Remember to replace package_file.deb with the file name you downloaded.
 
 4-  We will now start the Nessus Service with the command:
 
-`sudo /bin/systemctl start nessusd.service`
+`/bin/systemctl start nessusd.service`   (nos pedira una paswword = kali)
+
+
+
+5- Open up Firefox and goto the following URL:
+
+`https://localhost:8834`
+
+You may be prompted with a security risk alert.
+
+Click Advanced... -> Accept the Risk and Continue
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/e71d308e-b99b-4064-8ec1-1dc23aa05675)
+
+6- Accptamos registro offline
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/fcc83840-7329-4a68-8597-3b4dfe9c15d4)
+
+7- Instalacomo la opcion --> Nessus
+
+ 
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/fa6089c0-aa2e-4504-86b3-6f8edcdd5387)
+
+Pulsamos Skip
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/9f3697be-b4d0-4a71-83be-6b78b6917ada)
+
+Ponemos el codigo recibido en el eamil , 
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/831f1ec1-1355-46b5-9ec0-817f568059b1)
+
+Creamosa una cuenta con un nombres y usuario
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/81e3bc20-d9d8-4d35-85eb-343a2ceb7ff9)
+
+Empiza la descarga
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/7d8ce344-5190-4a2a-83fe-1fb32942c1b1)
 
 
