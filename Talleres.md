@@ -23,6 +23,8 @@ https://websploit.org/
 
 #  Nessus 
 
+## Instalacion
+
 1- Goto https://www.tenable.com/products/nessus/nessus-essentials and register an account. 
 
 Registrarse - (despues de registrarse nos dara un link de descarga)
@@ -88,6 +90,22 @@ Empiza la descarga
 Ahora se abrira el programa de Nessus 
 
 ![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/8e3be4ca-fcd3-490d-bbad-0790aa0bbae7)
+
+## Primeros pasos
+
+1- arrancar el servicio de nesuss
+
+ejecutar en el terminal : 
+`/bin/systemctl start nessusd.service`  pasword 'kali'
+
+2  Realizar scanner 
+
+Pilsar en 'mew Scan' y accederemos al menu
+
+![image](https://github.com/amgomar/Seguridad-Informatica/assets/108897474/d93abdea-54a6-490c-a999-f8cb2da841b4)
+
+
+
 
 
 
